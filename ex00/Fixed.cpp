@@ -3,7 +3,7 @@
 Fixed::Fixed()
 {
     std::cout << "Default contructor called" << std::endl;
-    fixedPointValue = 0;
+    _fixedPointValue = 0;
 }
 Fixed::~Fixed()
 {
@@ -19,17 +19,17 @@ Fixed& Fixed::operator=(const Fixed &other)
 {
     std::cout << "Copy assignment operator called" << std::endl;
     if (this != &other)
-       this->fixedPointValue = other.getRawBits();
+       this->_fixedPointValue = other.getRawBits();
     return *this;
 }
 
 int Fixed::getRawBits(void) const
 {
     std::cout << "getRawBits member function called" << std::endl;
-    return fixedPointValue;
+    return _fixedPointValue;
 }
 
 void Fixed::setRawBits(int const raw)
 {
-    fixedPointValue = raw;
+    _fixedPointValue = raw;
 }
